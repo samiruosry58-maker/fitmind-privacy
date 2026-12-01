@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سياسة الخصوصية | Privacy Policy - Fit Mind</title>
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;background:#071426;color:#e8f0f8;margin:0;line-height:1.8}
+  main{max-width:760px;margin:0 auto;padding:24px 18px 60px}
+  h1{color:#12c8f5;font-size:26px;margin-bottom:4px}
+  h2{color:#20d9b7;font-size:19px;margin-top:28px}
+  a{color:#12c8f5}
+  .card{background:#10233d;border:1px solid #1f3a5a;border-radius:14px;padding:6px 18px;margin:14px 0}
+  .en{direction:ltr;text-align:left}
+  .muted{color:#91a8c2;font-size:14px}
+  hr{border:0;border-top:1px solid #1f3a5a;margin:40px 0}
+  li{margin:4px 0}
+</style>
+</head>
+<body>
+<main>
+
+<!-- ====================== العربية ====================== -->
+<h1>سياسة الخصوصية - Fit Mind</h1>
+<p class="muted">آخر تحديث: December 1, 2026 &nbsp;|&nbsp; <a href="#english">English version below</a></p>
+
+<p>تطبيق <strong>Fit Mind</strong> ("التطبيق") لتتبع التمارين والتغذية، يقدمه <strong>Samir Yousry</strong> ("نحن"). توضح هذه الصفحة ما البيانات التي نجمعها، ولماذا، ومع من نشاركها، وكيف تحذفها.</p>
+
+<h2>1. البيانات التي نجمعها</h2>
+<div class="card"><ul>
+<li><strong>بيانات الحساب:</strong> البريد الإلكتروني، والاسم المعروض، وكلمة المرور (تُحفظ مشفّرة لدى خدمة المصادقة ولا نراها).</li>
+<li><strong>بيانات اللياقة والصحة التي تدخلها أنت:</strong> سجل التمارين، الوجبات والسعرات والماكروز، المياه، المكملات، الوزن وقياسات الجسم، الأهداف، الأطعمة المفضلة، وخطط الكوتش.</li>
+<li><strong>صور الوجبات:</strong> إذا اخترت تحليل صورة وجبة، تُرسل الصورة لتحليلها فقط.</li>
+<li><strong>البحث الصوتي:</strong> إذا استخدمت البحث الصوتي، يعالج التعرف على الكلام خدمة الجهاز (قد تكون خدمة Google على أندرويد) وفق سياستها.</li>
+<li><strong>الباركود:</strong> عند مسح منتج، يُرسل رقم الباركود إلى قاعدة Open Food Facts للحصول على بيانات المنتج.</li>
+</ul></div>
+<p>لا نجمع موقعك، ولا جهات اتصالك، ولا نعرض إعلانات، ولا نبيع بياناتك.</p>
+
+<h2>2. كيف نستخدم البيانات</h2>
+<ul>
+<li>لتشغيل التطبيق وحفظ بياناتك ومزامنتها بين أجهزتك.</li>
+<li>لتوليد ميزات الذكاء الاصطناعي: تحليل الوجبات، خطة التغذية، المراجعة اليومية، الوصفات، وبرنامج التمرين.</li>
+<li>لإرسال التذكيرات التي تفعّلها (تُجدول على جهازك).</li>
+</ul>
+
+<h2>3. الذكاء الاصطناعي (Google Gemini)</h2>
+<p>عند استخدام ميزات الذكاء الاصطناعي يرسل التطبيق المعلومات اللازمة للطلب فقط (مثل صورة الوجبة، أسماء الأطعمة والكميات، الأهداف، وبيانات التمرين المطلوبة) عبر خادمنا إلى خدمة <strong>Google Gemini</strong> للمعالجة. لا نرسل كلمة المرور أو بريدك الإلكتروني إلى خدمة الذكاء الاصطناعي. نتائج الذكاء الاصطناعي إرشادات عامة وقد تحتوي على أخطاء، وهي <strong>ليست نصيحة طبية</strong>. استشر طبيبك أو أخصائي تغذية قبل أي تغيير كبير.</p>
+
+<h2>4. أين تُخزّن البيانات ومع من نشاركها</h2>
+<ul>
+<li><strong>Supabase:</strong> نخزّن حسابك وبياناتك المتزامنة على خوادم Supabase.</li>
+<li><strong>Google (Gemini):</strong> للمعالجة بالذكاء الاصطناعي كما في البند 3.</li>
+<li><strong>Open Food Facts و USDA FoodData Central:</strong> لبحث بيانات الأطعمة (تُرسل كلمة البحث أو رقم الباركود فقط).</li>
+<li>لا نشارك بياناتك مع أي جهة أخرى إلا إذا طلب القانون ذلك.</li>
+<li>تُنقل البيانات عبر اتصال مشفّر (HTTPS).</li>
+<li>نحفظ نسخة من بياناتك على جهازك أيضاً.</li>
+</ul>
+
+<h2>5. مدة الاحتفاظ والحذف</h2>
+<p>نحتفظ ببياناتك طالما حسابك موجود. يمكنك حذف حسابك وكل بياناتك في أي وقت من داخل التطبيق: <strong>المزيد &larr; الحساب والخصوصية &larr; حذف الحساب والبيانات</strong>. يحذف التطبيق بياناتك من خادمنا وحسابك مباشرة، ويمسح بيانات الجهاز، وتُزال أي نسخ احتياطية متبقية خلال <strong>30 يوماً</strong> كحد أقصى.</p>
+<p>إذا لم تستطع الوصول إلى التطبيق، راسلنا على البريد أدناه واذكر بريد حسابك، وسنحذف حسابك وبياناتك خلال 30 يوماً.</p>
+
+<h2>6. حقوقك</h2>
+<p>يمكنك الاطلاع على بياناتك وتصديرها (المزيد &larr; الحساب والخصوصية &larr; تصدير بياناتي)، وتعديلها داخل التطبيق، وحذفها. يمكنك أيضاً مراسلتنا لأي طلب يخص بياناتك.</p>
+
+<h2>7. الأطفال</h2>
+<p>التطبيق غير موجّه لمن هم دون 13 عاماً، ولا نجمع بياناتهم عن علم. إذا علمت أن طفلاً أنشأ حساباً، راسلنا لنحذفه.</p>
+
+<h2>8. تنبيه صحي</h2>
+<p>التطبيق للمعلومات واللياقة العامة وليس بديلاً عن الطبيب. أوقف أي نشاط يسبب لك ألماً أو دواراً واستشر مختصاً.</p>
+
+<h2>9. التغييرات على هذه السياسة</h2>
+<p>قد نحدّث هذه الصفحة، وسنغيّر تاريخ "آخر تحديث" أعلاها عند ذلك.</p>
+
+<h2>10. التواصل</h2>
+<p>Samir Yousry<br>البريد الإلكتروني: <a href="mailto:samiruosry918@gmail.com">samiruosry918@gmail.com</a></p>
+
+<hr id="english">
+
+<!-- ====================== English ====================== -->
+<div class="en" lang="en" dir="ltr">
+<h1>Privacy Policy - Fit Mind</h1>
+<p class="muted">Last updated: December 1, 2026</p>
+
+<p><strong>Fit Mind</strong> (the "App") is a workout and nutrition tracking app provided by <strong>Samir Yousry</strong> ("we"). This page explains what data we collect, why, who we share it with, and how you can delete it.</p>
+
+<h2>1. Data we collect</h2>
+<div class="card"><ul>
+<li><strong>Account data:</strong> email address, display name, and password (stored hashed by our authentication provider; we cannot read it).</li>
+<li><strong>Fitness and health data you enter:</strong> workout logs, meals, calories and macros, water, supplements, weight and body measurements, goals, favorite foods, and coach plans.</li>
+<li><strong>Meal photos:</strong> if you choose to analyze a meal photo, the photo is sent for analysis only.</li>
+<li><strong>Voice search:</strong> if you use voice search, speech recognition is handled by your device's speech service (on Android this may be a Google service) under its own policy.</li>
+<li><strong>Barcodes:</strong> when you scan a product, the barcode number is sent to Open Food Facts to get product data.</li>
+</ul></div>
+<p>We do not collect your location or contacts, we show no ads, and we do not sell your data.</p>
+
+<h2>2. How we use data</h2>
+<ul>
+<li>To run the App, store your data and sync it across your devices.</li>
+<li>To provide AI features: meal analysis, nutrition plans, daily review, recipes, and workout programs.</li>
+<li>To deliver reminders you turn on (scheduled on your device).</li>
+</ul>
+
+<h2>3. AI processing (Google Gemini)</h2>
+<p>When you use an AI feature, the App sends only the information needed for that request (for example a meal photo, food names and amounts, your goals, and the workout data needed for a plan) through our server to <strong>Google Gemini</strong> for processing. We do not send your password or email address to the AI service. AI output is general guidance, may contain mistakes, and is <strong>not medical advice</strong>. Talk to your doctor or a dietitian before making major changes.</p>
+
+<h2>4. Where data is stored and who receives it</h2>
+<ul>
+<li><strong>Supabase:</strong> your account and synced data are stored on Supabase servers.</li>
+<li><strong>Google (Gemini):</strong> AI processing, as described in section 3.</li>
+<li><strong>Open Food Facts and USDA FoodData Central:</strong> food data lookups (only the search term or barcode is sent).</li>
+<li>We do not share your data with anyone else unless the law requires it.</li>
+<li>Data is sent over encrypted connections (HTTPS).</li>
+<li>A copy of your data is also kept on your device.</li>
+</ul>
+
+<h2>5. Retention and deletion</h2>
+<p>We keep your data while your account exists. You can delete your account and all your data at any time inside the App: <strong>More &rarr; Account &amp; Privacy &rarr; Delete account and data</strong>. The App deletes your data and account from our server right away and clears the data on your device. Any remaining backup copies are removed within <strong>30 days</strong> at most.</p>
+<p>If you cannot access the App, email us at the address below with your account email, and we will delete your account and data within 30 days.</p>
+
+<h2>6. Your rights</h2>
+<p>You can view and export your data (More &rarr; Account &amp; Privacy &rarr; Export my data), edit it in the App, and delete it. You can also contact us with any request about your data.</p>
+
+<h2>7. Children</h2>
+<p>The App is not directed to children under 13 and we do not knowingly collect their data. If you believe a child has created an account, contact us and we will delete it.</p>
+
+<h2>8. Health notice</h2>
+<p>The App provides general fitness and nutrition information and does not replace a doctor. Stop any activity that causes pain or dizziness and consult a professional.</p>
+
+<h2>9. Changes to this policy</h2>
+<p>We may update this page. When we do, we will change the "Last updated" date above.</p>
+
+<h2>10. Contact</h2>
+<p>Samir Yousry<br>Email: <a href="mailto:samiruosry918@gmail.com">samiruosry918@gmail.com</a></p>
+</div>
+
+</main>
+</body>
+</html>
